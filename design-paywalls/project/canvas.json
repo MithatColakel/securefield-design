@@ -996,12 +996,12 @@
    "x": 0,
    "y": 780,
    "w": 480,
-   "h": 640,
+   "h": 748,
    "page": "mac",
-   "title": "HOME_TOP_LEFT_PREMIUM · plans loaded · EN · app screenshot"
+   "title": "HOME_TOP_LEFT_PREMIUM · plans loaded · window as tall as the page (480 × 748) · EN · app screenshot, 7.6 (5)"
   },
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-Loading-EN.dc.html": {
-   "x": 560,
+   "x": 2240,
    "y": 780,
    "w": 480,
    "h": 640,
@@ -1009,7 +1009,7 @@
    "title": "HOME_TOP_LEFT_PREMIUM · loading — off-screen render of the app's paywall view, local build · EN · app screenshot"
   },
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-LoadFailed-EN.dc.html": {
-   "x": 1120,
+   "x": 2800,
    "y": 780,
    "w": 480,
    "h": 640,
@@ -1017,7 +1017,7 @@
    "title": "HOME_TOP_LEFT_PREMIUM · load failed — off-screen render of the app's paywall view, local build · EN · app screenshot"
   },
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PurchaseMessage-EN.dc.html": {
-   "x": 1680,
+   "x": 3360,
    "y": 780,
    "w": 480,
    "h": 640,
@@ -1025,15 +1025,15 @@
    "title": "HOME_TOP_LEFT_PREMIUM · purchase message — off-screen render, local build, sample plans · EN · app screenshot"
   },
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoaded-AR.dc.html": {
-   "x": 2240,
+   "x": 3920,
    "y": 780,
    "w": 480,
-   "h": 640,
+   "h": 732,
    "page": "mac",
-   "title": "HOME_TOP_LEFT_PREMIUM · plans loaded · AR · app screenshot"
+   "title": "HOME_TOP_LEFT_PREMIUM · plans loaded · window as tall as the page (480 × 732) · AR · app screenshot, 7.6 (5)"
   },
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-Loading-AR.dc.html": {
-   "x": 2800,
+   "x": 5600,
    "y": 780,
    "w": 480,
    "h": 640,
@@ -1041,7 +1041,7 @@
    "title": "HOME_TOP_LEFT_PREMIUM · loading — off-screen render of the app's paywall view, local build · AR · app screenshot"
   },
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-LoadFailed-AR.dc.html": {
-   "x": 3360,
+   "x": 6160,
    "y": 780,
    "w": 480,
    "h": 640,
@@ -1049,7 +1049,7 @@
    "title": "HOME_TOP_LEFT_PREMIUM · load failed — off-screen render of the app's paywall view, local build · AR · app screenshot"
   },
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PurchaseMessage-AR.dc.html": {
-   "x": 3920,
+   "x": 6720,
    "y": 780,
    "w": 480,
    "h": 640,
@@ -2055,6 +2055,46 @@
    "h": 2945,
    "page": "iphone",
    "title": "Proposal — VPN-1284 · flow 5B “Intro offer — first year, arm B (flow) VPN-1020” (107b840f) on test_intro_first_year · every text × 10 app languages (en, ar unchanged; de, es, fr, he, it, ja, ru, uk new) · text table"
+  },
+  "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoadedTrial-EN.dc.html": {
+   "x": 560,
+   "y": 780,
+   "w": 480,
+   "h": 767,
+   "page": "mac",
+   "title": "HOME_TOP_LEFT_PREMIUM · plans loaded, Yearly with a free trial · 480 × 767 · EN · app screenshot, 7.6 (5)"
+  },
+  "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoadedShortScreen-EN.dc.html": {
+   "x": 1120,
+   "y": 780,
+   "w": 480,
+   "h": 700,
+   "page": "mac",
+   "title": "HOME_TOP_LEFT_PREMIUM · plans loaded · 1440 × 900 screen: 480 × 700, the plans scroll, scroll bar shown · EN · app screenshot, 7.6 (5)"
+  },
+  "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoadedShortScreenTrial-EN.dc.html": {
+   "x": 1680,
+   "y": 780,
+   "w": 480,
+   "h": 700,
+   "page": "mac",
+   "title": "HOME_TOP_LEFT_PREMIUM · plans loaded, Yearly with a free trial · 1440 × 900 screen: 480 × 700, the plans scroll · EN · app screenshot, 7.6 (5)"
+  },
+  "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoadedTrial-AR.dc.html": {
+   "x": 4480,
+   "y": 780,
+   "w": 480,
+   "h": 751,
+   "page": "mac",
+   "title": "HOME_TOP_LEFT_PREMIUM · plans loaded, Yearly with a free trial · 480 × 751 · AR · app screenshot, 7.6 (5)"
+  },
+  "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoadedShortScreenTrial-AR.dc.html": {
+   "x": 5040,
+   "y": 780,
+   "w": 480,
+   "h": 700,
+   "page": "mac",
+   "title": "HOME_TOP_LEFT_PREMIUM · plans loaded, Yearly with a free trial · 1440 × 900 screen: 480 × 700, the plans scroll, scroll bar left · AR · app screenshot, 7.6 (5)"
   }
  },
  "order": [
@@ -2213,10 +2253,15 @@
   "iPad-SPEED_PROBLEM_FREEMIUM-SPEED_PROBLEM_ALTERNATIVE_1-AdaptyPreview-EN.dc.html",
   "iPad-SPEED_PROBLEM_FREEMIUM-SPEED_PROBLEM_ALTERNATIVE_1-AdaptyPreview-AR.dc.html",
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoaded-EN.dc.html",
+  "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoadedTrial-EN.dc.html",
+  "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoadedShortScreen-EN.dc.html",
+  "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoadedShortScreenTrial-EN.dc.html",
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-Loading-EN.dc.html",
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-LoadFailed-EN.dc.html",
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PurchaseMessage-EN.dc.html",
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoaded-AR.dc.html",
+  "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoadedTrial-AR.dc.html",
+  "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PlansLoadedShortScreenTrial-AR.dc.html",
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-Loading-AR.dc.html",
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-LoadFailed-AR.dc.html",
   "Mac-HOME_TOP_LEFT_PREMIUM-Paywall-PurchaseMessage-AR.dc.html",
@@ -3050,7 +3095,7 @@
   "mac-081": {
    "x": 0,
    "y": 530,
-   "text": "Plans loaded: app screenshot. Loading, load failed and purchase message: an off-screen render of the app's own paywall view from a local build (not the store app). The purchase message uses the render's sample plans ($47.99 / year with a 3-day trial, $7.99 / month).",
+   "text": "Plans loaded: app screenshots of Mac 7.6 (5): the window is as tall as the page; on a 1440 × 900 screen the plans scroll above the buy button. Loading, load failed, purchase message: older off-screen renders (before 7.6 (5), 640 pt window).",
    "page": "mac",
    "w": 1800,
    "size": "m",
