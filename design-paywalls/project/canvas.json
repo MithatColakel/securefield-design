@@ -2095,6 +2095,22 @@
    "h": 700,
    "page": "mac",
    "title": "HOME_TOP_LEFT_PREMIUM · plans loaded, Yearly with a free trial · 1440 × 900 screen: 480 × 700, the plans scroll, scroll bar left · AR · app screenshot, 7.6 (5)"
+  },
+  "iPad-WATCH_ADS-Proposal_VPN1382-LandscapeNoAdWatched-EN.dc.html": {
+   "x": 2248,
+   "y": 10508,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Proposal — VPN-1382 · WATCH_ADS · no ad watched · landscape · EN"
+  },
+  "iPad-WATCH_ADS-Proposal_VPN1382-LandscapeNoAdWatched-AR.dc.html": {
+   "x": 3538,
+   "y": 10508,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Proposal — VPN-1382 · WATCH_ADS · no ad watched · landscape · AR"
   }
  },
  "order": [
@@ -2233,6 +2249,8 @@
   "iPad-SERVER_PREMIUM-PremiumPopUp-PortraitServerBanner-AR.dc.html",
   "iPad-SERVER_PREMIUM-PremiumPopUp-LandscapePlain-AR.dc.html",
   "iPad-WATCH_ADS-Advertisement-LandscapeNoAdWatched-AR.dc.html",
+  "iPad-WATCH_ADS-Proposal_VPN1382-LandscapeNoAdWatched-EN.dc.html",
+  "iPad-WATCH_ADS-Proposal_VPN1382-LandscapeNoAdWatched-AR.dc.html",
   "iPad-DAILY_USING_USERS_FREE-Least_using_Users_FREE_introductory-AdaptyPreview-EN.dc.html",
   "iPad-DAILY_USING_USERS_FREE-Least_using_Users_FREE_introductory-AdaptyPreview-AR.dc.html",
   "iPad-NEVER_USED_YEARLY_OFFER-BEST_OFFER_FOR_YEARLY_NEVER_USED-AdaptyPreview-EN.dc.html",
@@ -4121,6 +4139,14 @@
    "size": "m",
    "fill": "gray",
    "text": "Texts — VPN-1284. Every text of the 6 VPN-1020 offer flows in the 10 languages of SecureField (en, ar, de, es, fr, he, it, ja, ru, uk). en and ar do not change. One text table per flow, to the right: text id × 10 languages, both states (offer and no offer), longer texts in yellow. The same words are in the file VPN-1284_six_flows_texts_10_languages.csv on VPN-1284 (for the draft copies, step 2). No new screen: the layout does not change.\nFonts. NAMU-1850 has Latin and Cyrillic letters, no Hebrew, Japanese or Arabic. RedHatDisplay-Regular has Latin letters only. de, es, fr, it: every text in the flow fonts. ru, uk: title, plan names and button in NAMU-1850; the other texts (Restore, mark, sub line, features, captions, prices, tag, renewal line, legal row) show Cyrillic letters in the iOS system font. he, ja: every text in the iOS system font, as Arabic today.\nHebrew. Adapty mirrors the whole screen for ar (close on the right, Restore on the left, tag on the left, text aligned right). Hebrew needs the same and nothing else. The Arabic layout works for Hebrew as it is. No right-to-left marks in any text.\nFit (measured at 375 pt and 390 pt with sample prices). Every one-line text fits. Titles and sub lines keep the number of lines of en, except: de “Premium, das ganze Jahr” (5A, 5B no offer) is 2 lines at 375 pt only; renewal lines in 5A and 5B can take 2 lines at 390 pt, as ar does today. The plan card is tight in ru with long ruble prices (1, 2A, 2B, 3); ru is the longest language of every flow, so the 375-pt renders in step 2 are ru.\nDesign review (step 3, 2026-11-28): DESIGN FAIL on the first draft copies, fixed by 11 text changes (no layout change). F1, ru plan card with long ruble prices: 2A and 3 caption without “Затем” (lc_17), 2B price slot shows the price only (lc_19). F2, he: non-breaking hyphen U+2011 in “ב‑Premium” (titles lc_4 of 2A, 2B, 3) and “ל‑Premium” (lc_6), so no line break after the hyphen. F3, ja: flow 1 title “トライアル終了” and 2A sub line “1か月無料で再開。いつでもキャンセル可能。” on one line. Accepted: renewal lines of 5A (ru, uk) and 5B (ru) on 2 lines at 390 pt, as ar. Each changed cell is marked in the tables.\nDesign review (step 3c, 2026-11-28): the 13 step-3b renders pass (ru offer cards of 2A, 2B and 3 fit; he title “שמרנו לך את” / “המקום ב‑Premium”; ja on one line). F4, 12 more text changes (no layout change). Plan card room = row minus both paddings: 300 pt at 375, 315 pt at 390. ru, long ruble prices: flow 1 plan names “Месяц” and “Неделя” (the app’s words, settings.planMonthly and PRODUCTS.WEEK), caption “… / нед.”, prices “… / мес.” and “… / нед.”; 2A and 2B plan name “Месяц” and no-offer price “… / мес.”. Euro prices: fr flow 1 Weekly price “… / sem.”; de 2B offer caption without “Dann”. he: no-break space before “השנתי.” in the flow 3 sub line lc_6. Minimum free room for each changed card: 6 pt at 375 pt, 21 pt at 390 pt. Accepted as measured: uk cards of 2A and 3 (offer, 3.1 and 1.4 pt free at 375 pt with dollar prices; the app’s word “безкоштовно” stays) and the ru flow 1 title (322.5 of 327 pt, NAMU-1850); check them on the device try."
+  },
+  "vpn1382-title": {
+   "x": 2248,
+   "y": 10378,
+   "text": "Proposal — VPN-1382 · WATCH_ADS · All users · app (Advertisement) — iPad sheet fixed: art inside its band, both buttons 460 × 64",
+   "page": "ipad",
+   "kind": "title1",
+   "maxW": 2500
   }
  }
 }
