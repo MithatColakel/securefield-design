@@ -2111,6 +2111,22 @@
    "h": 834,
    "page": "ipad",
    "title": "Proposal — VPN-1382 · WATCH_ADS · no ad watched · landscape · AR"
+  },
+  "iPad-WATCH_ADS-Proposal_VPN1415-LandscapeNoAdWatched-v2-EN.dc.html": {
+   "x": 4908,
+   "y": 10508,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Proposal — VPN-1415 v2 · WATCH_ADS · no ad watched · landscape · EN"
+  },
+  "iPad-WATCH_ADS-Proposal_VPN1415-LandscapeNoAdWatched-v2-AR.dc.html": {
+   "x": 6198,
+   "y": 10508,
+   "w": 1210,
+   "h": 834,
+   "page": "ipad",
+   "title": "Proposal — VPN-1415 v2 · WATCH_ADS · no ad watched · landscape · AR"
   }
  },
  "order": [
@@ -2251,6 +2267,8 @@
   "iPad-WATCH_ADS-Advertisement-LandscapeNoAdWatched-AR.dc.html",
   "iPad-WATCH_ADS-Proposal_VPN1382-LandscapeNoAdWatched-EN.dc.html",
   "iPad-WATCH_ADS-Proposal_VPN1382-LandscapeNoAdWatched-AR.dc.html",
+  "iPad-WATCH_ADS-Proposal_VPN1415-LandscapeNoAdWatched-v2-EN.dc.html",
+  "iPad-WATCH_ADS-Proposal_VPN1415-LandscapeNoAdWatched-v2-AR.dc.html",
   "iPad-DAILY_USING_USERS_FREE-Least_using_Users_FREE_introductory-AdaptyPreview-EN.dc.html",
   "iPad-DAILY_USING_USERS_FREE-Least_using_Users_FREE_introductory-AdaptyPreview-AR.dc.html",
   "iPad-NEVER_USED_YEARLY_OFFER-BEST_OFFER_FOR_YEARLY_NEVER_USED-AdaptyPreview-EN.dc.html",
@@ -4144,6 +4162,14 @@
    "x": 2248,
    "y": 10378,
    "text": "Proposal — VPN-1382 · WATCH_ADS · All users · app (Advertisement) — iPad sheet fixed: art inside its band, both buttons 460 × 64",
+   "page": "ipad",
+   "kind": "title1",
+   "maxW": 2500
+  },
+  "vpn1415-title": {
+   "x": 4908,
+   "y": 10378,
+   "text": "Proposal — VPN-1415 v2 · WATCH_ADS · All users · app (Advertisement) — the VPN-1382 fix, top artwork 16 px lower (board 12-03)",
    "page": "ipad",
    "kind": "title1",
    "maxW": 2500
