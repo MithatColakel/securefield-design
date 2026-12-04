@@ -1783,6 +1783,518 @@
    "h": 622,
    "page": "mac",
    "title": "Settings in the window · not premium · Show in Dock off · AR"
+  },
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-EN.dc.html": {
+   "x": 0,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone 390 × 844 · EN"
+  },
+  "iPhone-Report-Connected-ProposalVPN1499-EN.dc.html": {
+   "x": 470,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone 390 × 844 · EN"
+  },
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-AR.dc.html": {
+   "x": 940,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone 390 × 844 · AR"
+  },
+  "iPhone-Report-Connected-ProposalVPN1499-AR.dc.html": {
+   "x": 1410,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone 390 × 844 · AR"
+  },
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-HE.dc.html": {
+   "x": 1880,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone 390 × 844 · HE"
+  },
+  "iPhone-Report-Connected-ProposalVPN1499-HE.dc.html": {
+   "x": 2350,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone 390 × 844 · HE"
+  },
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-DE.dc.html": {
+   "x": 2820,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone 390 × 844 · DE"
+  },
+  "iPhone-Report-Connected-ProposalVPN1499-DE.dc.html": {
+   "x": 3290,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone 390 × 844 · DE"
+  },
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-ES.dc.html": {
+   "x": 3760,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone 390 × 844 · ES"
+  },
+  "iPhone-Report-Connected-ProposalVPN1499-ES.dc.html": {
+   "x": 4230,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone 390 × 844 · ES"
+  },
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-FR.dc.html": {
+   "x": 4700,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone 390 × 844 · FR"
+  },
+  "iPhone-Report-Connected-ProposalVPN1499-FR.dc.html": {
+   "x": 5170,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone 390 × 844 · FR"
+  },
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-IT.dc.html": {
+   "x": 5640,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone 390 × 844 · IT"
+  },
+  "iPhone-Report-Connected-ProposalVPN1499-IT.dc.html": {
+   "x": 6110,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone 390 × 844 · IT"
+  },
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-JA.dc.html": {
+   "x": 6580,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone 390 × 844 · JA"
+  },
+  "iPhone-Report-Connected-ProposalVPN1499-JA.dc.html": {
+   "x": 7050,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone 390 × 844 · JA"
+  },
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-RU.dc.html": {
+   "x": 7520,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone 390 × 844 · RU"
+  },
+  "iPhone-Report-Connected-ProposalVPN1499-RU.dc.html": {
+   "x": 7990,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone 390 × 844 · RU"
+  },
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-UK.dc.html": {
+   "x": 8460,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone 390 × 844 · UK"
+  },
+  "iPhone-Report-Connected-ProposalVPN1499-UK.dc.html": {
+   "x": 8930,
+   "y": 22764,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone 390 × 844 · UK"
+  },
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-EN.dc.html": {
+   "x": 0,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone SE 375 × 667 · EN"
+  },
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-EN.dc.html": {
+   "x": 455,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone SE 375 × 667 · EN"
+  },
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-AR.dc.html": {
+   "x": 910,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone SE 375 × 667 · AR"
+  },
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-AR.dc.html": {
+   "x": 1365,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone SE 375 × 667 · AR"
+  },
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-HE.dc.html": {
+   "x": 1820,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone SE 375 × 667 · HE"
+  },
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-HE.dc.html": {
+   "x": 2275,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone SE 375 × 667 · HE"
+  },
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-DE.dc.html": {
+   "x": 2730,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone SE 375 × 667 · DE"
+  },
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-DE.dc.html": {
+   "x": 3185,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone SE 375 × 667 · DE"
+  },
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-ES.dc.html": {
+   "x": 3640,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone SE 375 × 667 · ES"
+  },
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-ES.dc.html": {
+   "x": 4095,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone SE 375 × 667 · ES"
+  },
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-FR.dc.html": {
+   "x": 4550,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone SE 375 × 667 · FR"
+  },
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-FR.dc.html": {
+   "x": 5005,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone SE 375 × 667 · FR"
+  },
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-IT.dc.html": {
+   "x": 5460,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone SE 375 × 667 · IT"
+  },
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-IT.dc.html": {
+   "x": 5915,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone SE 375 × 667 · IT"
+  },
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-JA.dc.html": {
+   "x": 6370,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone SE 375 × 667 · JA"
+  },
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-JA.dc.html": {
+   "x": 6825,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone SE 375 × 667 · JA"
+  },
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-RU.dc.html": {
+   "x": 7280,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone SE 375 × 667 · RU"
+  },
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-RU.dc.html": {
+   "x": 7735,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone SE 375 × 667 · RU"
+  },
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-UK.dc.html": {
+   "x": 8190,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPhone SE 375 × 667 · UK"
+  },
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-UK.dc.html": {
+   "x": 8645,
+   "y": 24308,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPhone SE 375 × 667 · UK"
+  },
+  "iPhone-Report-ChooseProblemScrolledEndVariantB-ProposalVPN1499-EN.dc.html": {
+   "x": 0,
+   "y": 25675,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Variant B · Report · tunnel off, list scrolled to the end · iPhone 390 × 844 · EN"
+  },
+  "iPhone-Report-ConnectedScrolledEndVariantB-ProposalVPN1499-EN.dc.html": {
+   "x": 470,
+   "y": 25675,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Variant B · Report · tunnel on, list scrolled to the end · iPhone 390 × 844 · EN"
+  },
+  "iPhone-Report-ChooseProblemScrolledEndVariantB-ProposalVPN1499-AR.dc.html": {
+   "x": 940,
+   "y": 25675,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Variant B · Report · tunnel off, list scrolled to the end · iPhone 390 × 844 · AR"
+  },
+  "iPhone-Report-ConnectedScrolledEndVariantB-ProposalVPN1499-AR.dc.html": {
+   "x": 1410,
+   "y": 25675,
+   "w": 390,
+   "h": 844,
+   "page": "iphone",
+   "title": "Proposal — VPN-1499 · Variant B · Report · tunnel on, list scrolled to the end · iPhone 390 × 844 · AR"
+  },
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-EN.dc.html": {
+   "x": 0,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPad portrait · EN"
+  },
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-EN.dc.html": {
+   "x": 914,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPad portrait · EN"
+  },
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-AR.dc.html": {
+   "x": 1828,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPad portrait · AR"
+  },
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-AR.dc.html": {
+   "x": 2742,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPad portrait · AR"
+  },
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-HE.dc.html": {
+   "x": 3656,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPad portrait · HE"
+  },
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-HE.dc.html": {
+   "x": 4570,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPad portrait · HE"
+  },
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-DE.dc.html": {
+   "x": 5484,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPad portrait · DE"
+  },
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-DE.dc.html": {
+   "x": 6398,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPad portrait · DE"
+  },
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-ES.dc.html": {
+   "x": 7312,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPad portrait · ES"
+  },
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-ES.dc.html": {
+   "x": 8226,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPad portrait · ES"
+  },
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-FR.dc.html": {
+   "x": 9140,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPad portrait · FR"
+  },
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-FR.dc.html": {
+   "x": 10054,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPad portrait · FR"
+  },
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-IT.dc.html": {
+   "x": 10968,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPad portrait · IT"
+  },
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-IT.dc.html": {
+   "x": 11882,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPad portrait · IT"
+  },
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-JA.dc.html": {
+   "x": 12796,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPad portrait · JA"
+  },
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-JA.dc.html": {
+   "x": 13710,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPad portrait · JA"
+  },
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-RU.dc.html": {
+   "x": 14624,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPad portrait · RU"
+  },
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-RU.dc.html": {
+   "x": 15538,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPad portrait · RU"
+  },
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-UK.dc.html": {
+   "x": 16452,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel off · iPad portrait · UK"
+  },
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-UK.dc.html": {
+   "x": 17366,
+   "y": 23530,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-1499 · Report · tunnel on · iPad portrait · UK"
   }
  },
  "order": [
@@ -2005,7 +2517,71 @@
   "iPad-Connect-Portrait-NoPrompt-ProposalVPN907NoPrompt-AR.dc.html",
   "iPad-Connect-Landscape-NoPrompt-ProposalVPN907NoPrompt-AR.dc.html",
   "Mac-Panel-ConnectedOpenButton-ProposalVPN795-EN.dc.html",
-  "Mac-Panel-ConnectedOpenButton-ProposalVPN795-AR.dc.html"
+  "Mac-Panel-ConnectedOpenButton-ProposalVPN795-AR.dc.html",
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-EN.dc.html",
+  "iPhone-Report-Connected-ProposalVPN1499-EN.dc.html",
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-AR.dc.html",
+  "iPhone-Report-Connected-ProposalVPN1499-AR.dc.html",
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-HE.dc.html",
+  "iPhone-Report-Connected-ProposalVPN1499-HE.dc.html",
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-DE.dc.html",
+  "iPhone-Report-Connected-ProposalVPN1499-DE.dc.html",
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-ES.dc.html",
+  "iPhone-Report-Connected-ProposalVPN1499-ES.dc.html",
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-FR.dc.html",
+  "iPhone-Report-Connected-ProposalVPN1499-FR.dc.html",
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-IT.dc.html",
+  "iPhone-Report-Connected-ProposalVPN1499-IT.dc.html",
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-JA.dc.html",
+  "iPhone-Report-Connected-ProposalVPN1499-JA.dc.html",
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-RU.dc.html",
+  "iPhone-Report-Connected-ProposalVPN1499-RU.dc.html",
+  "iPhone-Report-ChooseProblem-ProposalVPN1499-UK.dc.html",
+  "iPhone-Report-Connected-ProposalVPN1499-UK.dc.html",
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-EN.dc.html",
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-EN.dc.html",
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-AR.dc.html",
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-AR.dc.html",
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-HE.dc.html",
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-HE.dc.html",
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-DE.dc.html",
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-DE.dc.html",
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-ES.dc.html",
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-ES.dc.html",
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-FR.dc.html",
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-FR.dc.html",
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-IT.dc.html",
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-IT.dc.html",
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-JA.dc.html",
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-JA.dc.html",
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-RU.dc.html",
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-RU.dc.html",
+  "iPhone-Report-ChooseProblemSE-ProposalVPN1499-UK.dc.html",
+  "iPhone-Report-ConnectedSE-ProposalVPN1499-UK.dc.html",
+  "iPhone-Report-ChooseProblemScrolledEndVariantB-ProposalVPN1499-EN.dc.html",
+  "iPhone-Report-ConnectedScrolledEndVariantB-ProposalVPN1499-EN.dc.html",
+  "iPhone-Report-ChooseProblemScrolledEndVariantB-ProposalVPN1499-AR.dc.html",
+  "iPhone-Report-ConnectedScrolledEndVariantB-ProposalVPN1499-AR.dc.html",
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-EN.dc.html",
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-EN.dc.html",
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-AR.dc.html",
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-AR.dc.html",
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-HE.dc.html",
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-HE.dc.html",
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-DE.dc.html",
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-DE.dc.html",
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-ES.dc.html",
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-ES.dc.html",
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-FR.dc.html",
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-FR.dc.html",
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-IT.dc.html",
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-IT.dc.html",
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-JA.dc.html",
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-JA.dc.html",
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-RU.dc.html",
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-RU.dc.html",
+  "iPad-Report-Portrait-ChooseProblem-ProposalVPN1499-UK.dc.html",
+  "iPad-Report-Portrait-Connected-ProposalVPN1499-UK.dc.html"
  ],
  "notes": {
   "iphone-Splash": {
@@ -2721,6 +3297,94 @@
    "page": "mac",
    "size": "m",
    "fill": "gray"
+  },
+  "vpn1499-iphone-block": {
+   "x": 0,
+   "y": 22264,
+   "kind": "title1",
+   "maxW": 9400,
+   "page": "iphone",
+   "text": "Proposal — VPN-1499 · Report sheet: \"Reset server list\" leaves the list of report choices and becomes a text button"
+  },
+  "vpn1499-iphone-row1": {
+   "x": 0,
+   "y": 22464,
+   "kind": "title1",
+   "maxW": 9400,
+   "page": "iphone",
+   "text": "Proposal — VPN-1499 · Main proposal · text button under \"No problem to report\" · iPhone 390 × 844 · tunnel off, tunnel on · EN AR HE DE ES FR IT JA RU UK"
+  },
+  "vpn1499-iphone-parts": {
+   "x": 9400,
+   "y": 22764,
+   "w": 1100,
+   "page": "iphone",
+   "size": "m",
+   "text": "Parts and tokens (VPN-1499)\n• Choice list (7.8): Unable to connect · No time left (VPN-1317, hourglass) · Connected but no internet · Premium/free membership issue · Low speed connection · Ad reward not received · Can't watch ads. ReportRow as today. The \"Reset server list\" row is gone from the list.\n• Text button \"Reset server list\" (REPORT.RESET_SERVERS): the RestoreCloseHeader text-button style (PaywallChrome). Body1: Red Hat Display Regular 15 pt, line height 21, tracking 0.04 (iPad × 1.3 = 19.5 pt). Colour --text-secondary (lightGreen #35DF91). No icon, no background, no border, no underline. Centred. Height at least 44 pt; padding 8 pt left and right.\n• Bottom area (outside the scroll): VStack spacing 4 { \"No problem to report\" (RadialGradientButton, 56 pt, unchanged); text button }. Padding top 8, sides 20, bottom 4 (today 12). The list above gets 40 pt less height; it scrolls and fades as today.\n• Tap: no change. resetServers(): the list resets, no report is filed, the existing alert, OK closes the sheet. Trace id report.refresh_servers as today.\n• Contrast: #35DF91 on the sheet #172231 = 9.2:1; on #000000 = 12.1:1 (AA 4.5:1 met).\n• Arabic and Hebrew: right to left. The text button is centred, so nothing moves; rows mirror as today.\n• Line length: one line in all 10 languages, also on the iPhone SE (375 pt; space 335 pt). Widest: es \"Restablecer la lista de servidores\", about 214 pt in the render. No language needs two lines.\n• Render notes: the runner has no SF fonts; Hebrew, Japanese, Russian and Ukrainian text uses fallback fonts in these frames (wider than SF). Row glyphs are stand-ins for the SF Symbols, as on the current rows."
+  },
+  "vpn1499-iphone-texts": {
+   "x": 10580,
+   "y": 22764,
+   "w": 900,
+   "page": "iphone",
+   "size": "m",
+   "text": "Texts (all in the app already, Localizable.xcstrings; no new string)\nREPORT.RESET_SERVERS: en Reset server list · ar إعادة ضبط قائمة الخوادم · he איפוס רשימת השרתים · de Serverliste zurücksetzen · es Restablecer la lista de servidores · fr Réinitialiser la liste des serveurs · it Ripristina l'elenco dei server · ja サーバーリストをリセット · ru Сбросить список серверов · uk Скинути список серверів\nREPORT.NO_TIME_LEFT (VPN-1317, branch VPN-424 commit 7f19997): en No time left · ar انتهى الوقت المتاح · he נגמר הזמן · de Keine Zeit mehr übrig · es Sin tiempo restante · fr Plus de temps disponible · it Tempo esaurito · ja 残り時間がありません · ru Время закончилось · uk Час закінчився\n\nPremium pills (Trello Wxtt1Mza): no \"Premium\" text pill on the current server list rows. Since 7.6 (5) a free user sees the 20 pt crown (VPN-1058, VPN-1082). Nothing drawn for it."
+  },
+  "vpn1499-iphone-row2": {
+   "x": 0,
+   "y": 24008,
+   "kind": "title1",
+   "maxW": 9400,
+   "page": "iphone",
+   "text": "Proposal — VPN-1499 · Main proposal · smallest iPhone: iPhone SE 375 × 667 (iOS 18) · tunnel off, tunnel on · EN AR HE DE ES FR IT JA RU UK"
+  },
+  "vpn1499-iphone-se": {
+   "x": 9100,
+   "y": 24308,
+   "w": 900,
+   "page": "iphone",
+   "size": "m",
+   "text": "iPhone SE frames: status bar 20 pt, no home indicator. The page sheet starts 10 pt under the status bar with 10 pt top corners. This sheet geometry is iOS's, not from the app code: check it on the first SE screenshot."
+  },
+  "vpn1499-iphone-row3": {
+   "x": 0,
+   "y": 25375,
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "iphone",
+   "text": "Proposal — VPN-1499 · Variant B (site only) · text button at the end of the scrolling list, above the pinned button · list scrolled to the end · EN AR"
+  },
+  "vpn1499-iphone-varb": {
+   "x": 1880,
+   "y": 25675,
+   "w": 900,
+   "page": "iphone",
+   "size": "m",
+   "text": "Variant B: the same text button as the last item of the scroll list (VStack spacing 12, as the rows). The pinned area stays as today. On a phone the list is longer than the screen, so the user sees the button only after scrolling to the end. That is why the main proposal puts it under the pinned button."
+  },
+  "vpn1499-ipad-block": {
+   "x": 0,
+   "y": 23030,
+   "kind": "title1",
+   "maxW": 18280,
+   "page": "ipad",
+   "text": "Proposal — VPN-1499 · Report sheet: \"Reset server list\" leaves the list of report choices and becomes a text button"
+  },
+  "vpn1499-ipad-row1": {
+   "x": 0,
+   "y": 23230,
+   "kind": "title1",
+   "maxW": 18280,
+   "page": "ipad",
+   "text": "Proposal — VPN-1499 · Main proposal · Report form sheet · portrait · tunnel off, tunnel on · EN AR HE DE ES FR IT JA RU UK"
+  },
+  "vpn1499-ipad-parts": {
+   "x": 18280,
+   "y": 23530,
+   "w": 900,
+   "page": "ipad",
+   "size": "m",
+   "text": "iPad: the same change as the iPhone (see the iPhone page). Type × 1.3: the text button is 19.5 pt, line height 27.3; height at least 44 pt. The form sheet has the same size in landscape, so the landscape sheet gets the same bottom area. \"You are connected\" (tunnel on): Body1 × 1.3, as on the iPhone."
   }
  }
 }
