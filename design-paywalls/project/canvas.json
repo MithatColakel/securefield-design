@@ -2118,7 +2118,7 @@
    "w": 1210,
    "h": 834,
    "page": "ipad",
-   "title": "Proposal — VPN-1415 v2 · WATCH_ADS · no ad watched · landscape · EN"
+   "title": "Approved, not built — VPN-1415 v2 · WATCH_ADS · no ad watched · landscape · EN"
   },
   "iPad-WATCH_ADS-Proposal_VPN1415-LandscapeNoAdWatched-v2-AR.dc.html": {
    "x": 6198,
@@ -2126,7 +2126,7 @@
    "w": 1210,
    "h": 834,
    "page": "ipad",
-   "title": "Proposal — VPN-1415 v2 · WATCH_ADS · no ad watched · landscape · AR"
+   "title": "Approved, not built — VPN-1415 v2 · WATCH_ADS · no ad watched · landscape · AR"
   }
  },
  "order": [
@@ -4161,7 +4161,7 @@
   "vpn1382-title": {
    "x": 2248,
    "y": 10378,
-   "text": "Proposal — VPN-1382 · WATCH_ADS · All users · app (Advertisement) — iPad sheet fixed: art inside its band, both buttons 460 × 64",
+   "text": "Proposal — VPN-1382 · WATCH_ADS · All users · app (Advertisement) — iPad sheet fixed: art inside its band, both buttons 460 × 64 · replaced by VPN-1415 v2",
    "page": "ipad",
    "kind": "title1",
    "maxW": 2500
@@ -4169,7 +4169,7 @@
   "vpn1415-title": {
    "x": 4908,
    "y": 10378,
-   "text": "Proposal — VPN-1415 v2 · WATCH_ADS · All users · app (Advertisement) — the VPN-1382 fix, top artwork 16 px lower (board 12-03)",
+   "text": "Approved, not built — VPN-1415 v2 (approved 2026-12-04) · WATCH_ADS · All users · app (Advertisement) — the VPN-1382 fix, top artwork 16 px lower",
    "page": "ipad",
    "kind": "title1",
    "maxW": 2500
