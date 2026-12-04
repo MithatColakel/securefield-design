@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
-<title>Proposal — VPN-1495 · NEW_YEAR 2027 (flow) · build note for SecurefieldiOS (after the board approves)</title>
+<title>Approved, not built — VPN-1484 · NEW_YEAR 2027 (flow) · build note for SecurefieldiOS</title>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -35,8 +35,8 @@ code { font-size: 17px; color: #fac762; }
 </style>
 </helmet>
 <div class="pg">
-<h1>Proposal — VPN-1495 · NEW_YEAR 2027 (flow) · build note for SecurefieldiOS (after the board approves)</h1>
-<div class="sub">Build after approval only. One new Adapty flow “NEW_YEAR 2027 (flow)”, one screen. Later changes are new versions of this flow, never a copy (board, 11-30).</div>
+<h1>Approved, not built — VPN-1484 · NEW_YEAR 2027 (flow) · build note for SecurefieldiOS</h1>
+<div class="sub">Approved 2026-12-04 (card ade2c5cd on VPN-1495), without the end line. One new Adapty flow “NEW_YEAR 2027 (flow)”, one screen. Later changes are new versions of this flow, never a copy (board, 11-30).</div>
 <h2>Who, where, product</h2><ul>
 <li>Users with no premium, iPhone only (the iPad keeps its own Premium screen). “Has premium today” keeps the normal premium flow.</li>
 <li>Shown by the New Year push (Fri 1 Jan) and at app start (<code>sf_app_open</code>), at most once per app start, after the onboarding, SecureField 7.8 and later. Never on or in the onboarding. Placements, audiences and going live: board and operator.</li>
@@ -47,8 +47,6 @@ code { font-size: 17px; color: #fac762; }
 <li>Switched texts: headline (ny_title_offer / ny_title_nooffer), subline (ny_sub_*), line under “Yearly” (ny_then_*), card price (ny_price_*), renewal line (ny_renew_*).</li>
 <li>Visibility on the same field (Offer only): the badge ny_badge and an 11 pt badge space above the card.</li>
 <li>Prices only from the product’s price fields: offer_price = introductory offer price, prod_price = product price. Never a typed price or percent.</li></ul>
-<h2>End line</h2><ul>
-<li>One text element <code>ny_end</code> (“Until 7 Jan”, Caption, #35df91, letter spacing 0.3, 6 pt above it as its own top padding). The board picks “with” or “without” on the card. “Without” = delete this one element; nothing else changes.</li></ul>
 <h2>Elements, top to bottom (iPhone pt)</h2><ul>
 <li>Screen: background linear gradient 135° #172231 → #000000 (token gradient-background). Safe area on, status bar light, scrollable on (as a safety net; nothing needs a scroll on iPhone SE).</li>
 <li>Header, height 44: close (44 × 44, icon-close 24 pt, action closeFlow) at the start; Restore at the end (Body1, #35df91, 8 pt side padding, action restorePurchases).</li>
@@ -56,7 +54,6 @@ code { font-size: 17px; color: #fac762; }
 <li>Pill (ny_pill): Body1, #000000 on linear gradient 135° #fac762 → #e59807, radius full, padding 2 / 12, letter spacing 0.6, 4 pt below the picture.</li>
 <li>Headline: H5 (NAMU-1850 28 / 30.8), #ffffff, centred, side padding 20, 8 pt below the pill.</li>
 <li>Subline: Body1 (15 / 21), #fac762, centred, 4 pt below.</li>
-<li>End line ny_end (see above).</li>
 <li>Features: 12 pt below, rows 4 pt apart, start-aligned block centred on screen: icon 24 · 8 · Body1 #ffffff · 8 · check 20. Icons: the BLACK_FRIDAY-flow media (icon-protection, icon-speed, icon-world, icon-done, icon-close: 576418–576423).</li>
 <li>Spacer (fill), the card, spacer (fill, at least 14). The free height of taller iPhones goes to these two spacers.</li>
 <li>Plan card: side margin 16, height 72, radius 24, fill #82b3f2 at 20 %, border 1 pt linear gradient 135° #fac762 → #e59807 (colour style). Padding start 20, end 16. Start: “Yearly” Subtitle1 (NAMU-1850 17) #ffffff, 6 pt, ny_then_* Caption #d1dcea. End: price Body1 #fac762, 16 pt, radio 28 pt (gradient #fac762 → #e59807, 1 pt border white 10 %). Badge: Caption #000000 on the gold gradient, padding 2 / 10, radius full, 11 pt above the card top, 20 pt from the start edge.</li>
@@ -67,7 +64,7 @@ code { font-size: 17px; color: #fac762; }
 <li>All 10 languages from the texts note (en default). Adapty mirrors ar and he (close on the right, Restore on the left, icons and checks swapped, badge on the right), as in BLACK_FRIDAY-flow.</li>
 <li>Fonts: the app’s bundled NAMU-1850 (headline, “Yearly”, Continue; it has Latin and Cyrillic) and Red Hat Display Regular (the rest). ar, he and ja fall back to the system font.</li></ul>
 <h2>Check after the build (design review)</h2><ul>
-<li>Renders “Built in Adapty — VPN-1495” at 375 × 667 in all 10 languages, Offer and No offer, with and without the end line; 402 × 874 in en, ar, he, ru. On 375 × 667 at first view: ✕, Restore, headline, the plan with its prices, Continue, Terms and Privacy.</li></ul>
+<li>Renders “Built in Adapty — VPN-1495” at 375 × 667 in all 10 languages, Offer and No offer; 402 × 874 in en, ar, he, ru. On 375 × 667 at first view: ✕, Restore, headline, the plan with its prices, Continue, Terms and Privacy.</li></ul>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1600, "height": 2000}}'>
