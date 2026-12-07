@@ -2495,6 +2495,222 @@
    "h": 1521,
    "page": "iphone",
    "title": "Approved, not built — VPN-1484 · NEW_YEAR 2027 (flow) · build note for SecurefieldiOS"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremium402_Opened_Before-EN.dc.html": {
+   "x": 0,
+   "y": 78830,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone 402 × 874 · opened · Before (today: flat #06070b bar, hard edge) · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremium402_Opened_A_ColoursMatched-EN.dc.html": {
+   "x": 482,
+   "y": 78830,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone 402 × 874 · opened · Variant A — colours matched: no flat band, 40 pt fade into the page colour · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremium402_Opened_B_BlurHairlineShadow-EN.dc.html": {
+   "x": 964,
+   "y": 78830,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone 402 × 874 · opened · Variant B — effects: background blur 20 + dark tint + 1 pt hairline + soft shadow · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremium402_Opened_Before-AR.dc.html": {
+   "x": 1446,
+   "y": 78830,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone 402 × 874 · opened · Before (today: flat #06070b bar, hard edge) · AR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremium402_Opened_A_ColoursMatched-AR.dc.html": {
+   "x": 1928,
+   "y": 78830,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone 402 × 874 · opened · Variant A — colours matched: no flat band, 40 pt fade into the page colour · AR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremium402_Opened_B_BlurHairlineShadow-AR.dc.html": {
+   "x": 2410,
+   "y": 78830,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone 402 × 874 · opened · Variant B — effects: background blur 20 + dark tint + 1 pt hairline + soft shadow · AR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremiumSE375_Scrolled50_Before-EN.dc.html": {
+   "x": 0,
+   "y": 80234,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone SE 375 × 667 · scrolled 50 pt · Before (today: flat #06070b bar, hard edge) · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremiumSE375_Scrolled50_A_ColoursMatched-EN.dc.html": {
+   "x": 455,
+   "y": 80234,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone SE 375 × 667 · scrolled 50 pt · Variant A — colours matched: no flat band, 40 pt fade into the page colour · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremiumSE375_Scrolled50_B_BlurHairlineShadow-EN.dc.html": {
+   "x": 910,
+   "y": 80234,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone SE 375 × 667 · scrolled 50 pt · Variant B — effects: background blur 20 + dark tint + 1 pt hairline + soft shadow · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremiumSE375_Scrolled50_Before-AR.dc.html": {
+   "x": 1365,
+   "y": 80234,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone SE 375 × 667 · scrolled 50 pt · Before (today: flat #06070b bar, hard edge) · AR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremiumSE375_Scrolled50_A_ColoursMatched-AR.dc.html": {
+   "x": 1820,
+   "y": 80234,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone SE 375 × 667 · scrolled 50 pt · Variant A — colours matched: no flat band, 40 pt fade into the page colour · AR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremiumSE375_Scrolled50_B_BlurHairlineShadow-AR.dc.html": {
+   "x": 2275,
+   "y": 80234,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone SE 375 × 667 · scrolled 50 pt · Variant B — effects: background blur 20 + dark tint + 1 pt hairline + soft shadow · AR"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremium402_Opened_Before-EN.dc.html": {
+   "x": 0,
+   "y": 81431,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone 402 × 874 · opened · Before (today: flat #06070b bar, hard edge) · EN"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremium402_Opened_A_ColoursMatched-EN.dc.html": {
+   "x": 482,
+   "y": 81431,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone 402 × 874 · opened · Variant A — colours matched: no flat band, 40 pt fade into the page colour · EN"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremium402_Opened_B_BlurHairlineShadow-EN.dc.html": {
+   "x": 964,
+   "y": 81431,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone 402 × 874 · opened · Variant B — effects: background blur 20 + dark tint + 1 pt hairline + soft shadow · EN"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremium402_Opened_Before-AR.dc.html": {
+   "x": 1446,
+   "y": 81431,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone 402 × 874 · opened · Before (today: flat #06070b bar, hard edge) · AR"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremium402_Opened_A_ColoursMatched-AR.dc.html": {
+   "x": 1928,
+   "y": 81431,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone 402 × 874 · opened · Variant A — colours matched: no flat band, 40 pt fade into the page colour · AR"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremium402_Opened_B_BlurHairlineShadow-AR.dc.html": {
+   "x": 2410,
+   "y": 81431,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone 402 × 874 · opened · Variant B — effects: background blur 20 + dark tint + 1 pt hairline + soft shadow · AR"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_Before-EN.dc.html": {
+   "x": 0,
+   "y": 82835,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone SE 375 × 667 · opened · Before (today: flat #06070b bar, hard edge) · EN"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_A_ColoursMatched-EN.dc.html": {
+   "x": 455,
+   "y": 82835,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone SE 375 × 667 · opened · Variant A — colours matched: no flat band, 40 pt fade into the page colour · EN"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_B_BlurHairlineShadow-EN.dc.html": {
+   "x": 910,
+   "y": 82835,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone SE 375 × 667 · opened · Variant B — effects: background blur 20 + dark tint + 1 pt hairline + soft shadow · EN"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_Before-AR.dc.html": {
+   "x": 1365,
+   "y": 82835,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone SE 375 × 667 · opened · Before (today: flat #06070b bar, hard edge) · AR"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_A_ColoursMatched-AR.dc.html": {
+   "x": 1820,
+   "y": 82835,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone SE 375 × 667 · opened · Variant A — colours matched: no flat band, 40 pt fade into the page colour · AR"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_B_BlurHairlineShadow-AR.dc.html": {
+   "x": 2275,
+   "y": 82835,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone SE 375 × 667 · opened · Variant B — effects: background blur 20 + dark tint + 1 pt hairline + soft shadow · AR"
+  },
+  "iPhone-PREMIUM_FLOWS-Proposal_VPN1502-BottomBar_Before_Texts10Languages.dc.html": {
+   "x": 0,
+   "y": 84032,
+   "w": 2154,
+   "h": 1320,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW (402) and SERVER_PREMIUM_FLOW (SE 375) · bottom bar in 10 languages · Before (today: flat #06070b bar, hard edge)"
+  },
+  "iPhone-PREMIUM_FLOWS-Proposal_VPN1502-BottomBar_A_ColoursMatched_Texts10Languages.dc.html": {
+   "x": 2234,
+   "y": 84032,
+   "w": 2154,
+   "h": 1320,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW (402) and SERVER_PREMIUM_FLOW (SE 375) · bottom bar in 10 languages · Variant A — colours matched: no flat band, 40 pt fade into the page colour"
+  },
+  "iPhone-PREMIUM_FLOWS-Proposal_VPN1502-BottomBar_B_BlurHairlineShadow_Texts10Languages.dc.html": {
+   "x": 4468,
+   "y": 84032,
+   "w": 2154,
+   "h": 1320,
+   "page": "iphone",
+   "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW (402) and SERVER_PREMIUM_FLOW (SE 375) · bottom bar in 10 languages · Variant B — effects: background blur 20 + dark tint + 1 pt hairline + soft shadow"
   }
  },
  "order": [
@@ -2806,7 +3022,34 @@
   "iPhone-NEW_YEAR-flow-Proposal_VPN1495-NoOffer_440-HE.dc.html",
   "iPhone-NEW_YEAR-flow-Proposal_VPN1495-NoOffer_440-RU.dc.html",
   "iPhone-NEW_YEAR-flow-Proposal_VPN1495-Texts10Languages.dc.html",
-  "iPhone-NEW_YEAR-flow-Proposal_VPN1495-BuildNote.dc.html"
+  "iPhone-NEW_YEAR-flow-Proposal_VPN1495-BuildNote.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremium402_Opened_Before-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremium402_Opened_A_ColoursMatched-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremium402_Opened_B_BlurHairlineShadow-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremium402_Opened_Before-AR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremium402_Opened_A_ColoursMatched-AR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremium402_Opened_B_BlurHairlineShadow-AR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremiumSE375_Scrolled50_Before-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremiumSE375_Scrolled50_A_ColoursMatched-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremiumSE375_Scrolled50_B_BlurHairlineShadow-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremiumSE375_Scrolled50_Before-AR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremiumSE375_Scrolled50_A_ColoursMatched-AR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN1502-HomePremiumSE375_Scrolled50_B_BlurHairlineShadow-AR.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremium402_Opened_Before-EN.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremium402_Opened_A_ColoursMatched-EN.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremium402_Opened_B_BlurHairlineShadow-EN.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremium402_Opened_Before-AR.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremium402_Opened_A_ColoursMatched-AR.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremium402_Opened_B_BlurHairlineShadow-AR.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_Before-EN.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_A_ColoursMatched-EN.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_B_BlurHairlineShadow-EN.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_Before-AR.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_A_ColoursMatched-AR.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_B_BlurHairlineShadow-AR.dc.html",
+  "iPhone-PREMIUM_FLOWS-Proposal_VPN1502-BottomBar_Before_Texts10Languages.dc.html",
+  "iPhone-PREMIUM_FLOWS-Proposal_VPN1502-BottomBar_A_ColoursMatched_Texts10Languages.dc.html",
+  "iPhone-PREMIUM_FLOWS-Proposal_VPN1502-BottomBar_B_BlurHairlineShadow_Texts10Languages.dc.html"
  ],
  "notes": {
   "pay-001": {
@@ -4620,6 +4863,63 @@
    "kind": "title1",
    "maxW": 12000,
    "text": "Approved, not built — VPN-1484 · NEW_YEAR 2027 (flow) · No offer · 375 × 667 in 10 languages, then 393, 402 and 440 pt in en, ar, he, ru"
+  },
+  "vpn1502-block": {
+   "x": 0,
+   "y": 77800,
+   "page": "iphone",
+   "kind": "title1",
+   "maxW": 12000,
+   "text": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW, SERVER_PREMIUM_FLOW (and SETTINGS_PREMIUM_FLOW: the same flow) · All users · Adapty Flow, built by SecurefieldiOS · no A/B · the bottom bar: a smooth change from the plan list into the bar"
+  },
+  "vpn1502-about": {
+   "x": 0,
+   "y": 77930,
+   "page": "iphone",
+   "w": 2400,
+   "size": "m",
+   "fill": "gray",
+   "text": "What this is. The board (Trello #231): the colour change at the top of the bottom bar looks bad. Today the bar is a flat #06070b band from 673 pt (iPhone 402 × 874). The page gradient (#182132 at the top to #06070b at the bottom of the screen) is still #0a0d14 there. So there is a step in colour, and the plan cards stop at a hard, straight line.\nBefore = today, drawn in the same way as A and B (compare with the app screenshots in the HOME_PREMIUM_FLOW and SERVER_PREMIUM_FLOW rows at the top).\nA · colours matched. The bar fill is one linear gradient: #0a0d14 at 0 % opacity, #0a0d14 at 40 pt, #06070b at the bottom. The bar starts 40 pt higher. The button, the texts and the links do not move. The cards fade out into the page colour. The fade also touches the orange edge of the selected card while it passes under the bar.\nB · effects. Background blur 24 + a dark tint (linear: #0a0d14 at 50 % → #06070b at 86 % at 72 pt → 94 % at the bottom) + a 1 pt top hairline (white 12 %) + a soft shadow above the bar (0, −12, blur 28, black 45 %). The cards stay visible, blurred, under the top of the bar.\nNo change to texts, prices, products, plan order, offers, placements, audiences, the green button, the orange edge or the blue badge.\nContrast (WCAG): Renews line #d1dcea 14.0–14.5 : 1, links #35df91 11.3–11.6 : 1 in Before, A and B.\nNot drawn: iPad and Mac. Adapty draws no flow there; users see the app's own Premium screen (see the iPad page). The onboarding (flow_onboarding, the last onboarding slide) is not touched.\nValues: measured from the app screenshots at 3× (there is no flow-config export of these two flows). Prices are App Store sandbox (US) samples. Type: SF Pro / SF Arabic on the device; the render uses Noto Sans, so line breaks can differ."
+  },
+  "vpn1502-row-home-402": {
+   "x": 0,
+   "y": 78700,
+   "page": "iphone",
+   "kind": "title1",
+   "maxW": 12000,
+   "text": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone 402 × 874 · opened · the unselected Monthly card passes under the bar · Before, A, B in EN, then AR"
+  },
+  "vpn1502-row-home-375": {
+   "x": 0,
+   "y": 80104,
+   "page": "iphone",
+   "kind": "title1",
+   "maxW": 12000,
+   "text": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW · iPhone SE 375 × 667 · scrolled 50 pt · the selected Yearly card (orange edge) passes under the bar · Before, A, B in EN, then AR"
+  },
+  "vpn1502-row-server-402": {
+   "x": 0,
+   "y": 81301,
+   "page": "iphone",
+   "kind": "title1",
+   "maxW": 12000,
+   "text": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone 402 × 874 · opened · all cards fit; only the colour step shows · Before, A, B in EN, then AR"
+  },
+  "vpn1502-row-server-375": {
+   "x": 0,
+   "y": 82705,
+   "page": "iphone",
+   "kind": "title1",
+   "maxW": 12000,
+   "text": "Proposal — VPN-1502 · SERVER_PREMIUM_FLOW · iPhone SE 375 × 667 · opened · the unselected Weekly card passes under the bar · Before, A, B in EN, then AR"
+  },
+  "vpn1502-row-10": {
+   "x": 0,
+   "y": 83902,
+   "page": "iphone",
+   "kind": "title1",
+   "maxW": 12000,
+   "text": "Proposal — VPN-1502 · the bottom bar in the 10 languages (en, ar, de, es, fr, he, it, ja, ru, uk) · HOME_PREMIUM_FLOW 402 and SERVER_PREMIUM_FLOW SE 375 · Before, A, B"
   }
  }
 }
