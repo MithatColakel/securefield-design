@@ -2711,6 +2711,14 @@
    "h": 1320,
    "page": "iphone",
    "title": "Proposal — VPN-1502 · HOME_PREMIUM_FLOW (402) and SERVER_PREMIUM_FLOW (SE 375) · bottom bar in 10 languages · Variant B — effects: background blur 20 + dark tint + 1 pt hairline + soft shadow"
+  },
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN727-Texts10Languages.dc.html": {
+   "x": 8980,
+   "y": 6137.734375,
+   "w": 3400,
+   "h": 3261,
+   "page": "iphone",
+   "title": "Approved, not built — VPN-727 · SecureField — Server Premium · every text × 10 app languages (en, ar as approved; de, es, fr, he, it, ja, ru, uk added by VPN-1826) · trial set and every-user set · text table"
   }
  },
  "order": [
@@ -2891,6 +2899,7 @@
   "iPad-HOME_PREMIUM_FLOW-Proposal_VPN727-YearlySelected-AR.dc.html",
   "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN727-YearlySelected-EN.dc.html",
   "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN727-YearlySelected-AR.dc.html",
+  "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN727-Texts10Languages.dc.html",
   "iPad-SERVER_PREMIUM_FLOW-Proposal_VPN727-YearlySelected-EN.dc.html",
   "iPad-SERVER_PREMIUM_FLOW-Proposal_VPN727-YearlySelected-AR.dc.html",
   "iPhone-YEARLY_50_OFF-flow-Proposal_VPN727-FirstYearIntro-EN.dc.html",
@@ -3898,7 +3907,7 @@
   "v727-iphone-SERVER_PREMIUM_FLOW-n2": {
    "x": 7100,
    "y": 6137.734375,
-   "text": "Texts — EN | AR (SecureField — Server Premium). Approved by the board on 2026-11-17 at d684e851. “app” = already in the app (Localizable.xcstrings). [price], [offer price], [monthly price], [offer duration] = Adapty product tags (prod_price, offer_price, prod_price_per_month, offer_full_duration), filled from the App Store; never typed.\n• Restore | استعادة (app)\n• Close | إغلاق (app)\n• Ultra-fast connection | اتصال فائق السرعة (app)\n• Worldwide locations | مواقع عالمية (app)\n• Unlimited protection | حماية غير محدودة (app)\n• That location is Premium | هذا الموقع لمشتركي Premium (approved 11-17 · in Adapty today)\n• Premium opens every location in the list — including the one you just tapped. | يفتح Premium كل المواقع في القائمة، بما فيها الموقع الذي ضغطت عليه للتو. (approved 11-17 · in Adapty today)\n• Yearly | سنوي (app)\n• Only [monthly price] / month | فقط [السعر الشهري] / شهر (app)\n• [price] / Year | [السعر] / سنة (app)\n• Best offer | أفضل عرض (app)\n• Monthly | شهري (app)\n• Cancel anytime | يمكنك الإلغاء في أي وقت (approved 11-17 · in Adapty today (Home flow))\n• [price] / Month | [السعر] / شهر (app)\n• Weekly | أسبوعي (app)\n• Then [price] / Week | ثم [السعر] / أسبوع (app)\n• Free for [offer duration] | مجانًا لمدة [مدة العرض] (in Adapty today (YEARLY_50_OFF flow))\n• Continue | متابعة (app)\n• Renews every year at [price] until you cancel. | يتجدد كل سنة بسعر [السعر] حتى تلغي الاشتراك. (approved 11-17 (VPN-873 pattern))\n• Privacy Policy | سياسة الخصوصية (app)\n• Terms of Use | شروط الاستخدام (app)\nUsers who get no offer see these texts in place of the offer texts:\n• [price] / Week | [السعر] / أسبوع (app)\n• Renews every month at [price] until you cancel. | يتجدد كل شهر بسعر [السعر] حتى تلغي الاشتراك. (approved 11-17 (VPN-873))\n• Renews every week at [price] until you cancel. | يتجدد كل أسبوع بسعر [السعر] حتى تلغي الاشتراك. (approved 11-17 (VPN-873 pattern))\nPrivacy Policy → https://securefieldapp.com/policy · Terms of Use → https://securefieldapp.com/terms",
+   "text": "Texts — EN | AR (SecureField — Server Premium). Approved by the board on 2026-11-17 at d684e851. “app” = already in the app (Localizable.xcstrings). [price], [offer price], [monthly price], [offer duration] = Adapty product tags (prod_price, offer_price, prod_price_per_month, offer_full_duration), filled from the App Store; never typed.\n• Restore | استعادة (app)\n• Close | إغلاق (app)\n• Ultra-fast connection | اتصال فائق السرعة (app)\n• Worldwide locations | مواقع عالمية (app)\n• Unlimited protection | حماية غير محدودة (app)\n• That location is Premium | هذا الموقع لمشتركي Premium (approved 11-17 · in Adapty today)\n• Premium opens every location in the list — including the one you just tapped. | يفتح Premium كل المواقع في القائمة، بما فيها الموقع الذي ضغطت عليه للتو. (approved 11-17 · in Adapty today)\n• Yearly | سنوي (app)\n• Only [monthly price] / month | فقط [السعر الشهري] / شهر (app)\n• [price] / Year | [السعر] / سنة (app)\n• Best offer | أفضل عرض (app)\n• Monthly | شهري (app)\n• Cancel anytime | يمكنك الإلغاء في أي وقت (approved 11-17 · in Adapty today (Home flow))\n• [price] / Month | [السعر] / شهر (app)\n• Weekly | أسبوعي (app)\n• Then [price] / Week | ثم [السعر] / أسبوع (app)\n• Free for [offer duration] | مجانًا لمدة [مدة العرض] (in Adapty today (YEARLY_50_OFF flow))\n• Continue | متابعة (app)\n• Renews every year at [price] until you cancel. | يتجدد كل سنة بسعر [السعر] حتى تلغي الاشتراك. (approved 11-17 (VPN-873 pattern))\n• Privacy Policy | سياسة الخصوصية (app)\n• Terms of Use | شروط الاستخدام (app)\nUsers who get no offer see these texts in place of the offer texts:\n• [price] / Week | [السعر] / أسبوع (app)\n• Renews every month at [price] until you cancel. | يتجدد كل شهر بسعر [السعر] حتى تلغي الاشتراك. (approved 11-17 (VPN-873))\n• Renews every week at [price] until you cancel. | يتجدد كل أسبوع بسعر [السعر] حتى تلغي الاشتراك. (approved 11-17 (VPN-873 pattern))\nPrivacy Policy → https://securefieldapp.com/policy · Terms of Use → https://securefieldapp.com/terms\nEvery app language (en, ar, de, es, fr, he, it, ja, ru, uk), trial set and every-user set: the text table to the right (VPN-1826).",
    "page": "iphone",
    "w": 1800,
    "size": "m",
