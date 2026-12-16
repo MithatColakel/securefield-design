@@ -18,11 +18,20 @@ A static review copy of the Securefield VPN design, with a Figma-like viewer.
 
 ## Update to a new commit
 
+The update runs in steps, so that no step is longer than one agent run. Run each picture part in its own run.
+
 ```sh
-tools/update.sh <SecureField checkout> <commit>   # copies the published folders, checks them, renders the images
-python3 -m http.server                           # check the page locally
-git add -A && git commit -m "Update to <commit>" && git push
+tools/update.sh <SecureField checkout> <commit>   # 1. prepare: copy the published folders, check them, build viewer/data.json
+tools/update.sh --status                          # 2. the parts and the pictures each still needs
+tools/update.sh --part <name>                     # 3. shoot one part: ds, screens-iphone, screens-ipad, screens-mac,
+                                                  #    paywalls-iphone, paywalls-ipad, paywalls-mac
+python3 -m http.server                           #    check the page locally
+tools/update.sh --publish "Update to <commit>"    # 4. only when every part is done: check, commit and push main
 ```
+
+- A part saves each picture when it is complete and skips pictures that exist. If a part stops (run time ended), run the same `--part` command again: it continues from the last saved picture. A done part is not shot again.
+- A part stops by itself after `SHOOT_MAX_MINUTES` (default 20) and says how many pictures are left.
+- `--publish` refuses while any part has pictures left, so the page is never published half-made.
 
 GitHub Pages publishes the `main` branch in one to two minutes. Then check the live page.
 
