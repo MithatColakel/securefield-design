@@ -2719,6 +2719,310 @@
    "h": 3261,
    "page": "iphone",
    "title": "Approved, not built — VPN-727 · SecureField — Server Premium · every text × 10 app languages (en, ar as approved; de, es, fr, he, it, ja, ru, uk added by VPN-1826) · trial set and every-user set · text table"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_Today_375-EN.dc.html": {
+   "x": 0,
+   "y": 87312,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · Before: today’s layout · Monthly selected · 375 × 667 (iPhone SE) · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_Today_402-EN.dc.html": {
+   "x": 455,
+   "y": 87312,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · Before: today’s layout · Monthly selected · 402 × 874 · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_Today_440-EN.dc.html": {
+   "x": 937,
+   "y": 87312,
+   "w": 440,
+   "h": 956,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · Before: today’s layout · Monthly selected · 440 × 956 (Pro Max) · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_Today_375-AR.dc.html": {
+   "x": 1457,
+   "y": 87312,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · Before: today’s layout · Monthly selected · 375 × 667 (iPhone SE) · AR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_Today_402-AR.dc.html": {
+   "x": 1912,
+   "y": 87312,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · Before: today’s layout · Monthly selected · 402 × 874 · AR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_Today_440-AR.dc.html": {
+   "x": 2394,
+   "y": 87312,
+   "w": 440,
+   "h": 956,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · Before: today’s layout · Monthly selected · 440 × 956 (Pro Max) · AR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-EN.dc.html": {
+   "x": 0,
+   "y": 88798,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 375 × 667 (iPhone SE) · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-DE.dc.html": {
+   "x": 455,
+   "y": 88798,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 375 × 667 (iPhone SE) · DE"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-ES.dc.html": {
+   "x": 910,
+   "y": 88798,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 375 × 667 (iPhone SE) · ES"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-FR.dc.html": {
+   "x": 1365,
+   "y": 88798,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 375 × 667 (iPhone SE) · FR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-IT.dc.html": {
+   "x": 1820,
+   "y": 88798,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 375 × 667 (iPhone SE) · IT"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-JA.dc.html": {
+   "x": 2275,
+   "y": 88798,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 375 × 667 (iPhone SE) · JA"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-RU.dc.html": {
+   "x": 2730,
+   "y": 88798,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 375 × 667 (iPhone SE) · RU"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-UK.dc.html": {
+   "x": 3185,
+   "y": 88798,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 375 × 667 (iPhone SE) · UK"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-AR.dc.html": {
+   "x": 3640,
+   "y": 88798,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 375 × 667 (iPhone SE) · AR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-HE.dc.html": {
+   "x": 4095,
+   "y": 88798,
+   "w": 375,
+   "h": 667,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 375 × 667 (iPhone SE) · HE"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-EN.dc.html": {
+   "x": 0,
+   "y": 89995,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 402 × 874 · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-DE.dc.html": {
+   "x": 482,
+   "y": 89995,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 402 × 874 · DE"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-ES.dc.html": {
+   "x": 964,
+   "y": 89995,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 402 × 874 · ES"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-FR.dc.html": {
+   "x": 1446,
+   "y": 89995,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 402 × 874 · FR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-IT.dc.html": {
+   "x": 1928,
+   "y": 89995,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 402 × 874 · IT"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-JA.dc.html": {
+   "x": 2410,
+   "y": 89995,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 402 × 874 · JA"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-RU.dc.html": {
+   "x": 2892,
+   "y": 89995,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 402 × 874 · RU"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-UK.dc.html": {
+   "x": 3374,
+   "y": 89995,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 402 × 874 · UK"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-AR.dc.html": {
+   "x": 3856,
+   "y": 89995,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 402 × 874 · AR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-HE.dc.html": {
+   "x": 4338,
+   "y": 89995,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 402 × 874 · HE"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-EN.dc.html": {
+   "x": 0,
+   "y": 91399,
+   "w": 440,
+   "h": 956,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 440 × 956 (Pro Max) · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-DE.dc.html": {
+   "x": 520,
+   "y": 91399,
+   "w": 440,
+   "h": 956,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 440 × 956 (Pro Max) · DE"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-ES.dc.html": {
+   "x": 1040,
+   "y": 91399,
+   "w": 440,
+   "h": 956,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 440 × 956 (Pro Max) · ES"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-FR.dc.html": {
+   "x": 1560,
+   "y": 91399,
+   "w": 440,
+   "h": 956,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 440 × 956 (Pro Max) · FR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-IT.dc.html": {
+   "x": 2080,
+   "y": 91399,
+   "w": 440,
+   "h": 956,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 440 × 956 (Pro Max) · IT"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-JA.dc.html": {
+   "x": 2600,
+   "y": 91399,
+   "w": 440,
+   "h": 956,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 440 × 956 (Pro Max) · JA"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-RU.dc.html": {
+   "x": 3120,
+   "y": 91399,
+   "w": 440,
+   "h": 956,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 440 × 956 (Pro Max) · RU"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-UK.dc.html": {
+   "x": 3640,
+   "y": 91399,
+   "w": 440,
+   "h": 956,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 440 × 956 (Pro Max) · UK"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-AR.dc.html": {
+   "x": 4160,
+   "y": 91399,
+   "w": 440,
+   "h": 956,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 440 × 956 (Pro Max) · AR"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-HE.dc.html": {
+   "x": 4680,
+   "y": 91399,
+   "w": 440,
+   "h": 956,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · A: price cards together, top block lower, buttons at the bottom; texts as today · Monthly selected · 440 × 956 (Pro Max) · HE"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutB_Row1NoSessionLimit_402-EN.dc.html": {
+   "x": 0,
+   "y": 92885,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · B: as A, row 1 “No session time limit” (live HOME_PREMIUM_FLOW text) in place of “Ultra-fast connection” · Monthly selected · 402 × 874 · EN"
+  },
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutB_Row1NoSessionLimit_402-AR.dc.html": {
+   "x": 482,
+   "y": 92885,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2438 · Keep Premium for less (flow 3d2c33c5) · trial ended · B: as A, row 1 “No session time limit” (live HOME_PREMIUM_FLOW text) in place of “Ultra-fast connection” · Monthly selected · 402 × 874 · AR"
   }
  },
  "order": [
@@ -3058,7 +3362,45 @@
   "iPhone-SERVER_PREMIUM_FLOW-Proposal_VPN1502-ServerPremiumSE375_Opened_B_BlurHairlineShadow-AR.dc.html",
   "iPhone-PREMIUM_FLOWS-Proposal_VPN1502-BottomBar_Before_Texts10Languages.dc.html",
   "iPhone-PREMIUM_FLOWS-Proposal_VPN1502-BottomBar_A_ColoursMatched_Texts10Languages.dc.html",
-  "iPhone-PREMIUM_FLOWS-Proposal_VPN1502-BottomBar_B_BlurHairlineShadow_Texts10Languages.dc.html"
+  "iPhone-PREMIUM_FLOWS-Proposal_VPN1502-BottomBar_B_BlurHairlineShadow_Texts10Languages.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_Today_375-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_Today_402-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_Today_440-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_Today_375-AR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_Today_402-AR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_Today_440-AR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-DE.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-ES.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-FR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-IT.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-JA.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-RU.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-UK.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-AR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_375-HE.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-DE.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-ES.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-FR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-IT.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-JA.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-RU.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-UK.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-AR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_402-HE.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-DE.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-ES.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-FR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-IT.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-JA.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-RU.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-UK.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-AR.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutA_440-HE.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutB_Row1NoSessionLimit_402-EN.dc.html",
+  "iPhone-HOME_PREMIUM_FLOW-Proposal_VPN2438-TrialEnded_LayoutB_Row1NoSessionLimit_402-AR.dc.html"
  ],
  "notes": {
   "pay-001": {
@@ -4929,6 +5271,81 @@
    "kind": "title1",
    "maxW": 12000,
    "text": "Proposal — VPN-1502 · the bottom bar in the 10 languages (en, ar, de, es, fr, he, it, ja, ru, uk) · HOME_PREMIUM_FLOW 402 and SERVER_PREMIUM_FLOW SE 375 · Before, A, B"
+  },
+  "vpn2438-block": {
+   "x": 0,
+   "y": 85752,
+   "page": "iphone",
+   "kind": "title1",
+   "maxW": 5600,
+   "text": "Proposal — VPN-2438 · Keep Premium for less — trial ended (Adapty flow 3d2c33c5) · audience 4: trial used, never paid · layout fix from the board's note of 12-20: price cards together, top block lower, buttons at the bottom · texts unchanged · iPhone"
+  },
+  "vpn2438-facts": {
+   "x": 0,
+   "y": 85882,
+   "page": "iphone",
+   "w": 1800,
+   "size": "m",
+   "fill": "gray",
+   "text": "What changes: the layout only. No new text, no Adapty change in this task.\nNote of 12-20 on the built screen: the gaps between the buttons are not set well, the page looks unbalanced; the titles and texts at the top must spread lower; the buttons must stay at the bottom.\nToday (row “Before”): the free height goes into equal gaps around the price cards (space-evenly). On a 402 pt phone the gaps are 59, 63 and 59 pt; on 440 pt 86, 90 and 86 pt. The cards float in the middle with an empty band above and below.\nA (main): 1. Monthly and Weekly sit together: 12 pt between the cards, 16 pt from Weekly to Continue, on every phone. 2. Continue, the renewal line and Privacy Policy · Terms of Use are pinned to the bottom safe area; the cards sit right above Continue. 3. The free height goes only into the top block: header → crown, crown → title, subtitle → rows, between the rows and rows → cards (see the spacing table). 4. Crown 80 pt and title 28 pt stay as today: a larger crown does not fit on the iPhone SE with two price cards, and a larger title wraps in Spanish and Russian.\nB (option, for the decision): A with row 1 “Ultra-fast connection” replaced by “No session time limit”, a text of the live HOME_PREMIUM_FLOW in all 10 languages. Reason: the speed measurements of 2026-11-23 found free servers are not slower than Premium servers. Icon: the app's Premium crown outline (Icons/Premium.svg, #FAC762, as the Premium button on Main), exported to icon-premium.png 72 × 72 for the builder. The app has no clock icon. B goes to the compliance check before the card.\nKept: every text, Monthly first with “Best offer” and selected, Weekly second, Restore, close, no offer, no “free” word, colours, crown, background, card and button style.\nPlacement: test_trial_ended today (nobody sees it); later Home Premium (Flow) and Server Premium (Flow) for audience 4, with a 10 % holdout. Who draws it: an Adapty flow (new draft version of 3d2c33c5). No season."
+  },
+  "vpn2438-spacing": {
+   "x": 1880,
+   "y": 85882,
+   "page": "iphone",
+   "w": 1800,
+   "size": "m",
+   "fill": "gray",
+   "text": "Spacing table — A and B, every iPhone. pt. “flex w” = flexible gap that shares the free height by its weight; it never goes below its minimum. Measured on the 375 / 402 / 440 frames (EN).\nTop (from the top safe area: 20 on SE, 62 on the others)\n• Header row (close, Restore): 44, fixed.\n• Header → crown: flex w 1, min 0 · 9.7 / 49.0 / 69.5\n• Crown: 80 × 80, fixed.\n• Crown → title: flex w 0.75, min 8 · 8.0 / 36.7 / 52.1\n• Title (H5, NAMU-1850 28 / 30.8) → subtitle (Body1 15 / 21): 8, fixed.\n• Subtitle → row 1: flex w 1, min 12 · 12.0 / 49.0 / 69.4\n• Row → row (rows 24 high): flex w 0.375 each, min 8 · 11.6 / 26.4 / 34.0\n• Row 3 → Monthly card: flex w 0.5, min 20 (the “Best offer” tag rises 13.78 above the card) · 20.0 / 24.5 / 34.7\nBottom (pinned to the bottom safe area: 34; SE 8 from the screen edge)\n• Monthly card 79.41 · Monthly → Weekly: 12, fixed · Weekly card 79.41\n• Weekly → Continue: 16, fixed · Continue 71.91 high, 34.17 from each side\n• Continue → renewal line (Caption 12 / 16.8): 12, fixed · renewal → legal line (16.8): 6, fixed\n• The bottom block is 310.33 high above the safe area. On every phone the gaps 12 and 16 stay the same; all extra height goes into the flexible gaps of the top block, never between the cards or between the cards and Continue.\nBuilder: the top block is a stack with flexible spacers (weights 1, 0.75, 1, 0.375, 0.375, 0.5); the bottom block is the flow's bottom-pinned part. If the builder has no weights: equal flexible spacers, with the same minimums and the same fixed values."
+  },
+  "vpn2438-texts": {
+   "x": 3760,
+   "y": 85882,
+   "page": "iphone",
+   "w": 1800,
+   "size": "m",
+   "fill": "gray",
+   "text": "Texts: as today's flow, in the 10 app languages (en, ar, de, es, fr, he, it, ja, ru, uk). en, ar and ru are checked against the board's test iPhone screenshots of the built flow; de, es, fr, he, it, ja and uk are the texts of the VPN-1284 table.\nNote: the built en screen shows “Only [weekly price] / week” and “[price] / Month” on the Monthly card. The VPN-1284 table has the shorter en lines of the board's 11-28 decision (“[weekly price] / week”, “[price]”). The frames show the built texts. This layout task does not change them.\nPrices: Adapty price fields, sample values. ar and ru: the store prices on the board's test iPhone (SAR, RUB). Other languages: US store prices.\nLongest language and wrap (measured at 375 pt on the runner): title — es “Tu prueba ha terminado” and ru “Пробный период истёк”, 322 of 327 pt, one line; every title is one line. Subtitle — de, 319 of 327 pt, one line; every subtitle is one line. Rows — fr row 2 “Emplacements dans le monde entier”, 239 pt (row with icons 299 of 375 pt), one line; every row is one line. Legal line — uk, 315 of 327 pt.\nFonts: the runner has no Apple system font. Arabic, Hebrew, Japanese and some Cyrillic letters use a fallback font. On the runner the ru renewal line wraps to two lines at 375 pt; on the board's test iPhone (SE size) it is one line. Nothing is cut in any of the 32 frames (checked by script: every text inside its box, at least 4 pt between the plan name and the price). Sizes and weights come from the flow, not from the render.\niPad (check, 834 × 1210, EN and AR, not on this canvas): the layout works, but the price cards stretch to 810 pt and the row gaps grow to about 80 pt. iPad needs its own frame (content about 440 pt wide, centred) before iPad users get Adapty screens (client_ipad_adapty_ui_v1 is off today)."
+  },
+  "vpn2438-row-0": {
+   "x": 0,
+   "y": 87182,
+   "page": "iphone",
+   "kind": "title1",
+   "maxW": 5600,
+   "text": "Before — today's layout (approved frame of 11-20, cards spaced evenly) · 375, 402, 440 · EN, AR · placement test_trial_ended · audience 4 · Adapty flow 3d2c33c5"
+  },
+  "vpn2438-row-1": {
+   "x": 0,
+   "y": 88668,
+   "page": "iphone",
+   "kind": "title1",
+   "maxW": 5600,
+   "text": "A — 375 × 667 (iPhone SE) · 10 languages · placement test_trial_ended (later Home Premium (Flow), Server Premium (Flow)) · audience 4: trial used, never paid · Adapty flow 3d2c33c5, new draft version · no A/B arm (10 % holdout)"
+  },
+  "vpn2438-row-2": {
+   "x": 0,
+   "y": 89865,
+   "page": "iphone",
+   "kind": "title1",
+   "maxW": 5600,
+   "text": "A — 402 × 874 · 10 languages · placement test_trial_ended (later Home Premium (Flow), Server Premium (Flow)) · audience 4: trial used, never paid · Adapty flow 3d2c33c5, new draft version · no A/B arm (10 % holdout)"
+  },
+  "vpn2438-row-3": {
+   "x": 0,
+   "y": 91269,
+   "page": "iphone",
+   "kind": "title1",
+   "maxW": 5600,
+   "text": "A — 440 × 956 (Pro Max) · 10 languages · placement test_trial_ended (later Home Premium (Flow), Server Premium (Flow)) · audience 4: trial used, never paid · Adapty flow 3d2c33c5, new draft version · no A/B arm (10 % holdout)"
+  },
+  "vpn2438-row-4": {
+   "x": 0,
+   "y": 92755,
+   "page": "iphone",
+   "kind": "title1",
+   "maxW": 5600,
+   "text": "B (option) — A with row 1 “No session time limit” · 402 × 874 · EN, AR · same placement and audience · for the decision; compliance check first"
   }
  }
 }
