@@ -2310,7 +2310,7 @@
    "w": 402,
    "h": 874,
    "page": "iphone",
-   "title": "Proposal — VPN-2613 · Step 2 · Apple's window: does not change (drawing) · iPhone 402 × 874 · EN"
+   "title": "Proposal — VPN-2613 · Step 2 · Apple's window: does not change · iPhone 402 × 874 · EN"
   },
   "iPhone-NotificationNote-Free402-ProposalVPN2613-AR.dc.html": {
    "x": 964,
@@ -2320,8 +2320,16 @@
    "page": "iphone",
    "title": "Proposal — VPN-2613 · Notification note · free text · iPhone 402 × 874 · AR"
   },
-  "iPhone-NotificationNote-Free402-ProposalVPN2613-HE.dc.html": {
+  "iPhone-NotificationNote-AppleWindow402-ProposalVPN2613-AR.dc.html": {
    "x": 1446,
+   "y": 28419,
+   "w": 402,
+   "h": 874,
+   "page": "iphone",
+   "title": "Proposal — VPN-2613 · Step 2 · Apple's window: does not change · iPhone 402 × 874 · AR"
+  },
+  "iPhone-NotificationNote-Free402-ProposalVPN2613-HE.dc.html": {
+   "x": 1928,
    "y": 28419,
    "w": 402,
    "h": 874,
@@ -2329,7 +2337,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPhone 402 × 874 · HE"
   },
   "iPhone-NotificationNote-Free402-ProposalVPN2613-DE.dc.html": {
-   "x": 1928,
+   "x": 2410,
    "y": 28419,
    "w": 402,
    "h": 874,
@@ -2337,7 +2345,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPhone 402 × 874 · DE"
   },
   "iPhone-NotificationNote-Free402-ProposalVPN2613-ES.dc.html": {
-   "x": 2410,
+   "x": 2892,
    "y": 28419,
    "w": 402,
    "h": 874,
@@ -2345,7 +2353,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPhone 402 × 874 · ES"
   },
   "iPhone-NotificationNote-Free402-ProposalVPN2613-FR.dc.html": {
-   "x": 2892,
+   "x": 3374,
    "y": 28419,
    "w": 402,
    "h": 874,
@@ -2353,7 +2361,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPhone 402 × 874 · FR"
   },
   "iPhone-NotificationNote-Free402-ProposalVPN2613-IT.dc.html": {
-   "x": 3374,
+   "x": 3856,
    "y": 28419,
    "w": 402,
    "h": 874,
@@ -2361,7 +2369,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPhone 402 × 874 · IT"
   },
   "iPhone-NotificationNote-Free402-ProposalVPN2613-JA.dc.html": {
-   "x": 3856,
+   "x": 4338,
    "y": 28419,
    "w": 402,
    "h": 874,
@@ -2369,7 +2377,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPhone 402 × 874 · JA"
   },
   "iPhone-NotificationNote-Free402-ProposalVPN2613-RU.dc.html": {
-   "x": 4338,
+   "x": 4820,
    "y": 28419,
    "w": 402,
    "h": 874,
@@ -2377,7 +2385,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPhone 402 × 874 · RU"
   },
   "iPhone-NotificationNote-Free402-ProposalVPN2613-UK.dc.html": {
-   "x": 4820,
+   "x": 5302,
    "y": 28419,
    "w": 402,
    "h": 874,
@@ -2598,7 +2606,7 @@
    "w": 834,
    "h": 1210,
    "page": "ipad",
-   "title": "Proposal — VPN-2613 · Step 2 · Apple's window: does not change (drawing) · iPad portrait 834 × 1210 · EN"
+   "title": "Proposal — VPN-2613 · Step 2 · Apple's window: does not change · iPad portrait 834 × 1210 · EN"
   },
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-AR.dc.html": {
    "x": 1828,
@@ -2608,8 +2616,16 @@
    "page": "ipad",
    "title": "Proposal — VPN-2613 · Notification note · free text · iPad portrait 834 × 1210 · AR"
   },
-  "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-HE.dc.html": {
+  "iPad-NotificationNote-Portrait-AppleWindow-ProposalVPN2613-AR.dc.html": {
    "x": 2742,
+   "y": 26340,
+   "w": 834,
+   "h": 1210,
+   "page": "ipad",
+   "title": "Proposal — VPN-2613 · Step 2 · Apple's window: does not change · iPad portrait 834 × 1210 · AR"
+  },
+  "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-HE.dc.html": {
+   "x": 3656,
    "y": 26340,
    "w": 834,
    "h": 1210,
@@ -2617,7 +2633,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPad portrait 834 × 1210 · HE"
   },
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-DE.dc.html": {
-   "x": 3656,
+   "x": 4570,
    "y": 26340,
    "w": 834,
    "h": 1210,
@@ -2625,7 +2641,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPad portrait 834 × 1210 · DE"
   },
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-ES.dc.html": {
-   "x": 4570,
+   "x": 5484,
    "y": 26340,
    "w": 834,
    "h": 1210,
@@ -2633,7 +2649,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPad portrait 834 × 1210 · ES"
   },
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-FR.dc.html": {
-   "x": 5484,
+   "x": 6398,
    "y": 26340,
    "w": 834,
    "h": 1210,
@@ -2641,7 +2657,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPad portrait 834 × 1210 · FR"
   },
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-IT.dc.html": {
-   "x": 6398,
+   "x": 7312,
    "y": 26340,
    "w": 834,
    "h": 1210,
@@ -2649,7 +2665,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPad portrait 834 × 1210 · IT"
   },
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-JA.dc.html": {
-   "x": 7312,
+   "x": 8226,
    "y": 26340,
    "w": 834,
    "h": 1210,
@@ -2657,7 +2673,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPad portrait 834 × 1210 · JA"
   },
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-RU.dc.html": {
-   "x": 8226,
+   "x": 9140,
    "y": 26340,
    "w": 834,
    "h": 1210,
@@ -2665,7 +2681,7 @@
    "title": "Proposal — VPN-2613 · Notification note · free text · iPad portrait 834 × 1210 · RU"
   },
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-UK.dc.html": {
-   "x": 9140,
+   "x": 10054,
    "y": 26340,
    "w": 834,
    "h": 1210,
@@ -3001,6 +3017,7 @@
   "iPhone-NotificationNote-Free402-ProposalVPN2613-EN.dc.html",
   "iPhone-NotificationNote-AppleWindow402-ProposalVPN2613-EN.dc.html",
   "iPhone-NotificationNote-Free402-ProposalVPN2613-AR.dc.html",
+  "iPhone-NotificationNote-AppleWindow402-ProposalVPN2613-AR.dc.html",
   "iPhone-NotificationNote-Free402-ProposalVPN2613-HE.dc.html",
   "iPhone-NotificationNote-Free402-ProposalVPN2613-DE.dc.html",
   "iPhone-NotificationNote-Free402-ProposalVPN2613-ES.dc.html",
@@ -3037,6 +3054,7 @@
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-EN.dc.html",
   "iPad-NotificationNote-Portrait-AppleWindow-ProposalVPN2613-EN.dc.html",
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-AR.dc.html",
+  "iPad-NotificationNote-Portrait-AppleWindow-ProposalVPN2613-AR.dc.html",
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-HE.dc.html",
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-DE.dc.html",
   "iPad-NotificationNote-Portrait-Free-ProposalVPN2613-ES.dc.html",
@@ -3868,7 +3886,7 @@
    "w": 1500,
    "size": "m",
    "page": "iphone",
-   "text": "Behaviour (for the builder)\n1. The sheet shows each time before Apple's window would open, until the user answers that window. A user who has answered it, yes or no, never sees the sheet.\n2. It closes only with \"Continue\". A tap on the dim and a swipe down do nothing. Then Apple's window opens.\n3. If the app closes before the answer, the sheet comes back at the next start.\n4. It comes after the onboarding, on the main screen, where Apple's window opens today (PushCenter.mainScreenVisible). It is not a part of the onboarding.\n5. It never lies over or under another sheet, paywall or campaign screen: one at a time. The Head of Technology decides the order in the build.\nWhich text: the user has Premium when the note shows → Premium text. Everyone else → free text.\nApple's window does not change. Our words never go into it."
+   "text": "Behaviour (for the builder)\n1. The sheet shows each time before Apple's window would open, until the user answers that window. A user who has answered it, yes or no, never sees the sheet.\n2. It closes only with \"Continue\". A tap on the dim and a swipe down do nothing. Then Apple's window opens.\n3. If the app closes before the answer, the sheet comes back at the next start.\n4. It comes after the onboarding, on the main screen, where Apple's window opens today (PushCenter.mainScreenVisible). It is not a part of the onboarding.\n5. It never lies over or under another sheet, paywall or campaign screen: one at a time. The Head of Technology decides the order in the build.\nWhich text: the user has Premium when the note shows → Premium text. Everyone else → free text. Choose the free or Premium text only after the app knows if the user has Premium, or after it stops waiting for that answer.\nApple's window does not change. Our words never go into it."
   },
   "vpn2613-iphone-parts": {
    "x": 1580,
@@ -3884,7 +3902,7 @@
    "w": 900,
    "size": "m",
    "page": "iphone",
-   "text": "Step 2, after \"Continue\". Apple's window: does not change. A drawing, only to explain the step: the look and the fonts come from iOS. The Arabic window is not drawn: the real Arabic system text needs a screenshot."
+   "text": "Step 2, after \"Continue\". Apple's window: does not change. Cut from a simulator screenshot (iOS 27.2) in English and Arabic and shown at its real place; iOS dims the screen by black 20 %. In Arabic the buttons change sides: Allow is on the left. None of our words are in it."
   },
   "vpn2613-iphone-row-402-Free": {
    "x": 0,
@@ -3892,7 +3910,7 @@
    "kind": "title1",
    "maxW": 9400,
    "page": "iphone",
-   "text": "Proposal — VPN-2613 · Notification note · free text · iPhone 402 × 874 · 10 languages · with Apple's window (step 2) after EN"
+   "text": "Proposal — VPN-2613 · Notification note · free text · iPhone 402 × 874 · 10 languages · with Apple's window (step 2) after EN and AR"
   },
   "vpn2613-iphone-row-SE-Free": {
    "x": 0,
@@ -3940,7 +3958,7 @@
    "w": 1700,
    "size": "m",
    "page": "ipad",
-   "text": "iPad: the sheet is as wide as the window, as today. The text column is 460 wide and centred: the same width as the button (its cap in the code), so the lines stay short in portrait and landscape. Type × 1.3 (H6 28.6, Body1 19.5, button 22.1); paddings do not scale. Tallest: 5 lines, sheet 398 of 834 in landscape.\nBehaviour and parts: see the iPhone page, section Proposal — VPN-2613 · Notification note before Apple's window."
+   "text": "iPad: the sheet is as wide as the window, as today. The text column is 460 wide and centred: the same width as the button (its cap in the code), so the lines stay short in portrait and landscape. Type × 1.3 (H6 28.6, Body1 19.5, button 22.1); paddings do not scale. Tallest: 5 lines, sheet 398 of 834 in landscape.\nChoose the free or Premium text only after the app knows if the user has Premium, or after it stops waiting for that answer.\nBehaviour and parts: see the iPhone page, section Proposal — VPN-2613 · Notification note before Apple's window."
   },
   "vpn2613-ipad-system": {
    "x": 1780,
@@ -3948,7 +3966,7 @@
    "w": 1100,
    "size": "m",
    "page": "ipad",
-   "text": "Step 2, after \"Continue\". Apple's window: does not change. A drawing, only to explain the step: the look and the fonts come from iOS. The Arabic window is not drawn: the real Arabic system text needs a screenshot."
+   "text": "Step 2, after \"Continue\". Apple's window: does not change. Cut from a simulator screenshot (iOS 27.2) in English and Arabic and shown at its real place; iOS dims the screen by black 20 %. In Arabic the buttons change sides: Allow is on the left. None of our words are in it."
   },
   "vpn2613-ipad-row-Portrait-Free": {
    "x": 0,
@@ -3956,7 +3974,7 @@
    "kind": "title1",
    "maxW": 9400,
    "page": "ipad",
-   "text": "Proposal — VPN-2613 · Notification note · free text · iPad portrait 834 × 1210 · 10 languages · with Apple's window (step 2) after EN"
+   "text": "Proposal — VPN-2613 · Notification note · free text · iPad portrait 834 × 1210 · 10 languages · with Apple's window (step 2) after EN and AR"
   },
   "vpn2613-ipad-row-Landscape-Free": {
    "x": 0,

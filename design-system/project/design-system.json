@@ -14,7 +14,8 @@
   "Icons",
   "Flags",
   "Images",
-  "Lotties"
+  "Lotties",
+  "System-Windows"
  ],
  "assetGroups": {
   "Logos": {
@@ -39,6 +40,11 @@
   },
   "Lotties": {
    "name": "Lotties",
+   "order": [],
+   "files": {}
+  },
+  "System-Windows": {
+   "name": "System-Windows",
    "order": [],
    "files": {}
   }
